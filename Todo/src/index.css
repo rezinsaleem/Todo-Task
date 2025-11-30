@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+
+:root {
+  --background:#ededed;
+  --foreground:#0a0a0a ;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+html,
+body {
+  overflow-x: hidden;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  background: transparent;
+}
+
+/* Hide thumb until hover */
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(rgba(118, 38, 24, 1), rgba(70, 23, 15, 1));
+  border-radius: 8px;
+  border: 2.4px solid transparent;
+
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+/* Show on hover */
+*:hover::-webkit-scrollbar-thumb {
+  opacity: 1;
+}
